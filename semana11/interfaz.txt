@@ -1,0 +1,5 @@
+la interfaz tendra un formulario sencillo para crear una causa comunitaria donde se podra escribir el titulo de la iniciativa la descripcion detallada y la fecha de registro
+
+tambien contara con una vista de causas disponibles organizada como una lista limpia para que cualquier vecino pueda leer los proyectos activos en su zona
+
+cada causa de la lista tendra un boton para apoyar la causa y un contador que se actualice de forma automatica mostrando el total de apoyos recibidos sin enseñar nombres ni datos privados de la gente

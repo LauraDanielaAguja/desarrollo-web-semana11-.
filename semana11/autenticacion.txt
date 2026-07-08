@@ -1,0 +1,5 @@
+el login es el proceso que nos sirve para identificar con nombre de usuario y contraseña a una persona antes de dejarla entrar a las funciones internas de la plataforma de la comunidad
+
+es super importante proteger ciertas rutas porque pueden tener datos delicados reportes internos o acciones criticas como borrar informacion que no deberia estar abierta para que cualquiera la manipule de forma anonima
+
+por temas de seguridad publica nunca se deben exponer contraseñas numeros de documentos de identidad telefonos personales ubicaciones exactas de los lideres ni ningun tipo de token o clave de api del servidor interno
